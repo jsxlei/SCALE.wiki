@@ -81,8 +81,11 @@ imputed results improved identification of motifs by **[chromVAR](https://github
 left figure is the deviations score of significant motifs(adj_p_value of variability < 0.05).  
 right figure is the t-SNE plot using the motifs heatmap.
 
-![](https://github.com/jsxlei/SCALE/blob/master/docs/png/motif_heatmap.png)
-![](https://github.com/jsxlei/SCALE/blob/master/docs/png/motif_tsne.png) 
+<p float="left">
+  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/motif_heatmap.png" height="500" />
+  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/motif_tsne.png" height="300" /> 
+</p>
+
 
 ### cluster-specific peaks
 We provide 
@@ -93,16 +96,15 @@ score_mat = mat_specificity_score(imputed, y)
 peak_index, peak_labels = cluster_specific(score_mat, np.unique(y), top=200)
 
 for data in [raw, imputed]:
-    plot_heatmap(data.iloc[peak_index], y=y, row_labels=peak_labels, 
-                 ncol=3, cmap='Reds', vmax=1, row_cluster=False, legend_font=6, cax_title='Peak Value',
+    plot_heatmap(data.iloc[peak_index], y=y, row_labels=peak_labels, ncol=3, cmap='Reds', 
+                 vmax=1, row_cluster=False, legend_font=6, cax_title='Peak Value',
                  figsize=(8, 10), bbox_to_anchor=(0.4, 1.2), position=(0.8, 0.76, 0.1, 0.015))
 ```
 
 <p float="left">
-  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/raw.png" height="600" />
-  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/imputed.png" height="600" /> 
+  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/raw.png" height="500" />
+  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/imputed.png" height="500" /> 
 </p>
-![](https://github.com/jsxlei/SCALE/blob/master/docs/png/raw.png)
-![](https://github.com/jsxlei/SCALE/blob/master/docs/png/imputed.png)
+
 
 
