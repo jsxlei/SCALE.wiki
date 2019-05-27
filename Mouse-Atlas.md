@@ -1,11 +1,13 @@
 ## Tutorial on Mouse Atlas dataset
 
-SCALE supports for scATAC-seq of large data (10,000 or greater) with scalable time. Usually, these data are stored in sparse data form, like mtx format. Here we introduce how to use SCALE for this format.
+SCALE supports for scATAC-seq of large data (100,000 or greater) with scalable time. Usually, these data are stored in sparse data form, like mtx format. Here we introduce how to use SCALE for this format.
 
 There should be three files store together in one folder:  
 * **count matrix**: data.mtx or data.mtx.gz  
 * **peaks**: peaks.txt  
 * **cell id**: cell_id.txt  
+
+We define a class [SingleCellDataset](https://github.com/jsxlei/SCALE/blob/master/scale/dataset.py) to load scATAC-seq data.
 
 ### Get started
 Download the **[mouse atlas](https://cloud.tsinghua.edu.cn/d/cd5ea4ea93c04513966f/)** dataset
