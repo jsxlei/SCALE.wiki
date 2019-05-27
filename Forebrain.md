@@ -82,7 +82,7 @@ left figure is the deviations score of significant motifs(adj_p_value of variabi
 right figure is the t-SNE plot using the motifs heatmap.
 
 <p float="left">
-  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/motif_heatmap.png" height="500" />
+  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/motif_heatmap.png" height="400" />
   <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/motif_tsne.png" height="300" /> 
 </p>
 
