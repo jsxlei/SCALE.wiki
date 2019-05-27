@@ -1,13 +1,24 @@
 ## Tutorial on Forebrain dataset
 
-Get Started from scATAC-seq data matrix
-## 1. Run SCALE (command line)  
+## Installation
+#### install via pip:
+
+	pip install scale-atac
+	
+#### install from GitHub
+
+	git clone git://github.com/jsxlei/SCALE.git
+	cd SCALE
+	python setup.py install
+
+Get Started from scATAC-seq data matrix **[Forebrain](https://cloud.tsinghua.edu.cn/d/21975230039b46b8890e/)**
+## Run SCALE (command line)  
 ```
-  SCALE.py -d Forebrain -k 8
+SCALE.py -d Forebrain -k 8
 ```
 all results are saved in default output dir **output/**
 
-## 2. Results (python environment)
+## Results (python environment)
 Load required packages
 ```
 import pandas as pd
