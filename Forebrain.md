@@ -88,7 +88,7 @@ right figure is the t-SNE plot using the motifs heatmap.
 
 
 ### cluster-specific peaks
-We provide 
+We provide an entropy-based method tto calculate cluster specificity for each peak across cluters.
 ```
 from scale.specifity import cluster_specific, mat_specificity_score
 
@@ -102,8 +102,8 @@ for data in [raw, imputed]:
 ```
 
 <p float="left">
-  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/raw.png" height="500" />
-  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/imputed.png" height="500" /> 
+  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/raw.png" height="400" />
+  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/imputed.png" height="400" /> 
 </p>
 
 
