@@ -14,6 +14,7 @@ output:
 
 ## 2. Results
 
-![]('../docs/png/Forebrain.png')
+[](png/tsne.png)
+[](png/binary.png)
 
 ## 2. Downstream analysis
