@@ -78,7 +78,7 @@ Use functions in SCALE packages.
 
 ## Tutorial
 
-#### Run SCALE on dense matrix, e.g. [Forebrain](https://github.com/jsxlei/SCALE/wiki/Forebrain) dataset (k=8):  
+#### Run SCALE on dense matrix, e.g. [Forebrain](https://github.com/jsxlei/SCALE/wiki/Forebrain) dataset (k=8, 2088 cells):  
 
 	SCALE.py -d Forebrain -k 8
 
