@@ -14,7 +14,9 @@ output:
 
 ## 2. Results
 
-[](png/tsne.png)
-[](png/binary.png)
+### visualization
+![t-SNE visualization](https://github.com/jsxlei/SCALE/blob/master/docs/png/Forebrain.png)
 
+### clustering results 
+![](https://github.com/jsxlei/SCALE/blob/master/docs/png/confusion_matrix.png)
 ## 2. Downstream analysis
