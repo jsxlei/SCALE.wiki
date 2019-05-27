@@ -11,7 +11,7 @@
 	cd SCALE
 	python setup.py install
 
-Get started from scATAC-seq data matrix **[Forebrain](https://cloud.tsinghua.edu.cn/d/21975230039b46b8890e/)**
+Get started with downloaded scATAC-seq data **[Forebrain](https://cloud.tsinghua.edu.cn/d/21975230039b46b8890e/)**
 ## Run SCALE (command line)  
 ```
 SCALE.py -d Forebrain -k 8
