@@ -12,4 +12,8 @@ output:
 4. model.pt
 5. tsne.txt
 
+## 2. Results
+
+![]('../docs/png/Forebrain.png')
+
 ## 2. Downstream analysis
