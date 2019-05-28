@@ -80,6 +80,8 @@ for i, peak_index in enumerate(peaks_of_feature):
   <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/BP_feature3.png" height="200" /> 
 </p>
 
+We used **[GREAT](http://great.stanford.edu/public/html/)** to predict functions of cis-regulatory regions.
+
 ### imputation
 imputed data are saved in **imputed_data.txt**
 ```
