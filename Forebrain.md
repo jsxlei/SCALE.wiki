@@ -1,10 +1,7 @@
 ## Tutorial on Forebrain dataset
 
 ## Installation
-#### install via pip:
 
-	pip install scale-atac
-	
 #### install from GitHub
 
 	git clone git://github.com/jsxlei/SCALE.git
