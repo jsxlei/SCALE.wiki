@@ -6,7 +6,11 @@
 SCALE neural network is implemented in [Pytorch](https://pytorch.org/) framework.  
 Running SCALE on CUDA is recommended if available.   
 	
-#### install from GitHub
+#### install via pip
+
+    pip install scale-atac
+
+#### or install from GitHub
 
 	git clone git://github.com/jsxlei/SCALE.git
 	cd SCALE
@@ -28,6 +32,9 @@ Input scATAC-seq data should be one of:
 #### Or Run SCALE with estimated k: 
 
     SCALE.py -d [input_dir]
+
+#### Data availability
+Download all the **[provided datasets](https://cloud.tsinghua.edu.cn/d/b0711f8e7b1946e7b186/)** and **[mouse_atlas dataset](https://cloud.tsinghua.edu.cn/d/cd5ea4ea93c04513966f/)**
 
 
 #### Useful options  
