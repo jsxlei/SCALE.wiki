@@ -6,11 +6,7 @@
 SCALE neural network is implemented in [Pytorch](https://pytorch.org/) framework.  
 Running SCALE on CUDA is recommended if available.   
 	
-#### install via pip
-
-    pip install scale-atac
-
-#### or install from GitHub
+#### install from GitHub
 
 	git clone git://github.com/jsxlei/SCALE.git
 	cd SCALE
@@ -33,9 +29,8 @@ Input scATAC-seq data should be one of:
 
     SCALE.py -d [input_dir]
 
-#### Data availability
+#### Data availability  
 Download all the **[provided datasets](https://cloud.tsinghua.edu.cn/d/b0711f8e7b1946e7b186/)** and **[mouse_atlas dataset](https://cloud.tsinghua.edu.cn/d/cd5ea4ea93c04513966f/)**
-
 
 #### Useful options  
 * save results in a specific folder: [-o] or [--outdir] 
@@ -81,13 +76,16 @@ Use functions in SCALE packages.
 
 ## Tutorial
 
-#### Run SCALE on dense matrix, e.g. [Forebrain](https://github.com/jsxlei/SCALE/wiki/Forebrain) dataset (k=8, 2,088 cells):  
+
+#### [Tutorial Forebrain](https://github.com/jsxlei/SCALE/wiki/Forebrain)  
+Run SCALE on dense matrix [Forebrain](https://cloud.tsinghua.edu.cn/d/21975230039b46b8890e/) dataset (k=8, 2088 cells):  
 
 	SCALE.py -d Forebrain -k 8
 
 ![](https://github.com/jsxlei/SCALE/blob/master/docs/png/Forebrain.png)
 	
-#### Run SCALE on sparse matrix, e.g. [Mouse Atlas](https://github.com/jsxlei/SCALE/wiki/Mouse-Atlas) dataset (k=30, ~80,000 cells):
+#### [Tutorial Mouse Atlas](https://github.com/jsxlei/SCALE/wiki/Mouse-Atlas)  
+Run SCALE on sparse matrix [Mouse Atlas](https://cloud.tsinghua.edu.cn/d/cd5ea4ea93c04513966f/) dataset (k=30, ~80,000 cells):
 	
 	SCALE.py -d mouse_atlas -k 30 -x 4
 	
