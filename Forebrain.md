@@ -103,19 +103,22 @@ right figure is the t-SNE plot using the motifs heatmap.
 We provide an entropy-based method tto calculate cluster specificity for each peak across cluters.
 ```
 from scale.specifity import cluster_specific, mat_specificity_score
+from scale.utils import binarization
 
+binary = binarization(imputed, raw)
 score_mat = mat_specificity_score(imputed, y)
 peak_index, peak_labels = cluster_specific(score_mat, np.unique(y), top=200)
 
-for data in [raw, imputed]:
+for data in [raw, imputed, binary]:
     plot_heatmap(data.iloc[peak_index], y=y, row_labels=peak_labels, ncol=3, cmap='Reds', 
                  vmax=1, row_cluster=False, legend_font=6, cax_title='Peak Value',
                  figsize=(8, 10), bbox_to_anchor=(0.4, 1.2), position=(0.8, 0.76, 0.1, 0.015))
 ```
 
 <p float="left">
-  <img src="https://github.com/jsxlei/SCALE/wiki/png/raw.png" height="400" />
-  <img src="https://github.com/jsxlei/SCALE/wiki/png/imputed.png" height="400" /> 
+  <img src="https://github.com/jsxlei/SCALE/wiki/png/raw.png" width="200" />
+  <img src="https://github.com/jsxlei/SCALE/wiki/png/imputed.png" width="200" /> 
+  <img src="https://github.com/jsxlei/SCALE/wiki/png/binary.png" width="200" /> 
 </p>
 
 
