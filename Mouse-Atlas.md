@@ -28,6 +28,6 @@ SCALE.py -d mouse_atlas -k 30 -x 4
 ### visualization and clustering
 t-SNE embedding is saved in **tsne.txt** and **tsne.pdf** labeled by cluster assignments in **cluster_assignments.txt**
 
-![](https://github.com/jsxlei/SCALE/blob/master/docs/png/mouse_atlas.png)
+![](https://github.com/jsxlei/SCALE/wiki/png/mouse_atlas.png)
 
 All the other analysis can refer to [tutorial of Forebrain](https://github.com/jsxlei/SCALE/wiki/Forebrain)
