@@ -31,7 +31,8 @@ from scale.plot import plot_embedding, plot_heatmap
 ### visualization
 t-SNE embedding is saved in **tsne.txt** and **tsne.pdf** labeled by cluster assignments.
 
-![t-SNE visualization](https://github.com/jsxlei/SCALE/blob/master/docs/png/Forebrain.png)
+![t-SNE visualization][[png/Forebrain.png]]
+
 
 ### clustering results 
 clustering results are saved in **cluster_assignments.txt**
@@ -50,7 +51,7 @@ plot_heatmap(feature.T, y,
              bbox_to_anchor=(1.1, 1.1), position=(0.92, 0.15, .08, .04))
 ```
 
-![](https://github.com/jsxlei/SCALE/blob/master/docs/png/feature_heatmap.png)
+[[png/feature_heatmap.png]]
 
 interpret features
 ```
@@ -76,8 +77,8 @@ for i, peak_index in enumerate(peaks_of_feature):
 ```
 
 <p float="left">
-  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/feature3.png" height="200" />
-  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/BP_feature3.png" height="200" /> 
+  <img src="https://github.com/jsxlei/SCALE/wiki/png/feature3.png" height="200" />
+  <img src="https://github.com/jsxlei/SCALE/wiki/png/BP_feature3.png" height="200" /> 
 </p>
 
 We used **[GREAT](http://great.stanford.edu/public/html/)** to predict functions of cis-regulatory regions.
@@ -93,8 +94,8 @@ left figure is the deviations score of significant motifs(adj_p_value of variabi
 right figure is the t-SNE plot using the motifs heatmap.
 
 <p float="left">
-  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/motif_heatmap.png" height="400" />
-  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/motif_tsne.png" height="300" /> 
+  <img src="https://github.com/jsxlei/SCALE/wiki/png/motif_heatmap.png" height="400" />
+  <img src="https://github.com/jsxlei/SCALE/wiki/png/motif_tsne.png" height="300" /> 
 </p>
 
 
@@ -113,8 +114,8 @@ for data in [raw, imputed]:
 ```
 
 <p float="left">
-  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/raw.png" height="400" />
-  <img src="https://github.com/jsxlei/SCALE/blob/master/docs/png/imputed.png" height="400" /> 
+  <img src="https://github.com/jsxlei/SCALE/wiki/png/raw.png" height="400" />
+  <img src="https://github.com/jsxlei/SCALE/wiki/png/imputed.png" height="400" /> 
 </p>
 
 
