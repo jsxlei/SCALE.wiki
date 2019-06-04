@@ -31,7 +31,7 @@ from scale.plot import plot_embedding, plot_heatmap
 ### visualization
 t-SNE embedding is saved in **tsne.txt** and **tsne.pdf** labeled by cluster assignments.
 
-![t-SNE visualization][[png/Forebrain.png]]
+[[png/Forebrain.png]]
 
 
 ### clustering results 
