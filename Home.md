@@ -1,5 +1,5 @@
 # Single-Cell ATAC-seq analysis via Latent feature Extraction
-![](https://github.com/jsxlei/SCALE/blob/master/docs/png/model.png)
+[[https://github.com/jsxlei/SCALE/wiki/png/model.png]]
 
 ## Installation  
 
