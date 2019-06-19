@@ -10,7 +10,7 @@ There should be three files store together in one folder:
 We define a class [SingleCellDataset](https://github.com/jsxlei/SCALE/blob/master/scale/dataset.py) to load scATAC-seq data.
 
 ### Get started
-Download the **mouse atlas** dataset [[Download]](https://cloud.tsinghua.edu.cn/d/cd5ea4ea93c04513966f/)
+Download the **mouse atlas** dataset [[Download]](https://cloud.tsinghua.edu.cn/d/cb184fb60c574cffa93e/)
 
 ### Run SCALE (command line)
 ```
@@ -30,4 +30,14 @@ t-SNE embedding is saved in **tsne.txt** and **tsne.pdf** labeled by cluster ass
 
 ![](https://github.com/jsxlei/SCALE/wiki/png/mouse_atlas.png)
 
-All the other analysis can refer to [tutorial of Forebrain](https://github.com/jsxlei/SCALE/wiki/Forebrain)
+Select the interesting peaks and change the sparse matrix into dense matrix,  
+
+    from scale.dataset import read_mtx
+    import pandas as pd
+
+    data, peaks, cell_id = read_mtx(input_dir)
+    data = pd.DataFrame(data.toarray(), index=peaks, columns=cell_id)
+    data = data.loc[peak_interest]
+
+
+then perform downstream analysis similar to [tutorial of Forebrain](https://github.com/jsxlei/SCALE/wiki/Forebrain) 
