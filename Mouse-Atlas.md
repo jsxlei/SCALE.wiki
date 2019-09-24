@@ -5,7 +5,7 @@ SCALE supports for scATAC-seq of large data (100,000 or greater) with scalable t
 There should be three files store together in one folder:  
 * **count matrix**: data.mtx or data.mtx.gz  
 * **peaks**: peaks.txt  
-* **cell id**: cell_id.txt  
+* **barcodes**: barcodes.txt  
 
 We define a class [SingleCellDataset](https://github.com/jsxlei/SCALE/blob/master/scale/dataset.py) to load scATAC-seq data.
 
