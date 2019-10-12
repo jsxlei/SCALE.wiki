@@ -21,7 +21,7 @@ Load required packages
 ```
 import pandas as pd
 import numpy as np
-import sklearn.metric import confusion_matrix
+from sklearn.metrics import confusion_matrix
 from matplotlib import pyplot as plt
 import seaborn as sns
 
