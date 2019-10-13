@@ -11,7 +11,7 @@
 Get started with downloaded scATAC-seq data **Forebrain** [[Download]](https://cloud.tsinghua.edu.cn/d/bda0332212154163a647/)
 ## Run SCALE (command line)  
 ```
-SCALE.py -d Forebrain/data.txt -k 8
+SCALE.py -d Forebrain/data.txt -k 8 --impute
 ```
 input_dir is **Forebrain**  
 all results are saved in default output dir **output/**
