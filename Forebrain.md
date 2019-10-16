@@ -53,35 +53,6 @@ plot_heatmap(feature.T, y,
 
 [[png/feature_heatmap.png]]
 
-interpret features
-```
-weight = get_decoder_weight('output/model.pt')
-weight_index = imputed.index
-peaks_of_feature = peak_selection(weight, weight_index)
-
-raw = pd.read_csv(input_dir+'/data.txt', sep='\t', index_col=0) # load raw count matrix
-
-for i, peak_index in enumerate(peaks_of_feature):
-     peak_data = raw.loc[peak_index]
-     plot_heatmap(peak_data, y
-                  cmap='Reds', 
-                  figsize=(10,4), 
-                  cax_title='Peak value', 
-                  ylabel='{} peaks of feature {}'.format(len(peak_index), i+1),
-                  vmax=1, vmin=0, legend_font=8,
-                  row_cluster=False,
-                  show_legend=True,
-                  show_cax = True,
-                  bbox_to_anchor=(0.4, 1.32),
-                  ncols=4)
-```
-
-<p float="left">
-  <img src="https://github.com/jsxlei/SCALE/wiki/png/feature3.png" height="200" />
-  <img src="https://github.com/jsxlei/SCALE/wiki/png/BP_feature3.png" height="200" /> 
-</p>
-
-We used **[GREAT](http://great.stanford.edu/public/html/)** to predict functions of cis-regulatory regions.
 
 ### imputation
 imputed data are saved in **imputed_data.txt**
