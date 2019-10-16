@@ -65,7 +65,7 @@ imputed = pd.read_csv('output/imputed_data.txt', sep='\t', index_col=0)
 ```
 or **binary_imputed** folder  
 ```
-imputed = read_mtx('output/binary_imputed').T.toarray()
+imputed = read_mtx('output/binary_imputed').toarray().T
 ```
 
 imputed results improved identification of motifs by **[chromVAR](https://github.com/GreenleafLab/chromVAR)**.  
