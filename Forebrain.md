@@ -13,6 +13,10 @@ Get started with downloaded scATAC-seq data **Forebrain** [[Download]](https://c
 ```
 SCALE.py -d Forebrain/data.txt -k 8 --impute
 ```
+or
+```
+SCALE.py -d Forebrain/data.txt -k 8 --binary
+```
 input_dir is **Forebrain**  
 all results are saved in default output dir **output/**
 
@@ -58,6 +62,10 @@ plot_heatmap(feature.T, y,
 imputed data are saved in **imputed_data.txt**
 ```
 imputed = pd.read_csv('output/imputed_data.txt', sep='\t', index_col=0)
+```
+or **binary_imputed** folder  
+```
+imputed = read_mtx('output/binary_imputed').T.toarray()
 ```
 
 imputed results improved identification of motifs by **[chromVAR](https://github.com/GreenleafLab/chromVAR)**.  
