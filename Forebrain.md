@@ -37,7 +37,7 @@ t-SNE embedding is saved in **tsne.txt** and **tsne.pdf** labeled by cluster ass
 ### clustering results 
 clustering results are saved in **cluster_assignments.txt**
 ```
-y = pd.read_csv('output/cluster_assignments.txt', sep='\t', index_col=0, header=None)
+y = pd.read_csv('output/cluster_assignments.txt', sep='\t', index_col=0, header=None)[1].values
 ```
 
 ### feature
