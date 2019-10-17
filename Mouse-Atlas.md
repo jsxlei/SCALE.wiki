@@ -3,7 +3,7 @@
 SCALE supports for scATAC-seq of large dataset (>100k cells) with scalable time. Usually, these data are stored in sparse data form, like mtx format. Here we introduce how to use SCALE for this format.
 
 There should be three files store together in one folder:  
-* **count matrix**: data.mtx or data.mtx.gz  
+* **count matrix**: counts.mtx or counts.mtx.gz  
 * **peaks**: peaks.txt  
 * **barcodes**: barcodes.txt  
 
