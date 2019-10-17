@@ -12,16 +12,11 @@ Running SCALE on CUDA is recommended if available.
 	cd SCALE
 	python setup.py install
     
-Installation only requieres a few minutes.  
-If you have any problem with installing pytorch, use
-
-	conda install pytorch torchvision -c pytorch
-
-or refer to [this](https://pytorch.org/get-started/locally/) for more detail
+Installation only requires a few minutes.  
 
 ## Quick Start
 
-## Input: 
+#### Input
 * either a **count matrix file**:  
 	* row is peak and column is barcode, in **txt** / **tsv** (sep=**"\t"**) or **csv** (sep=**","**) format
 * or a **folder** contains **three files**:   
@@ -29,20 +24,36 @@ or refer to [this](https://pytorch.org/get-started/locally/) for more detail
 	* **peak file**: 1-column of peaks **chr_start_end**, filename contains key word **"peak"**  
 	* **barcode file**: 1-column of barcodes, filename contains key word **"barcode"**
 
-#### Run SCALE with known cluster number k:  
+#### Run
+with known cluster number k:  
 
     SCALE.py -d [input] -k [k]
 
-#### Or Run SCALE with k estimated by SCALE if k is unknown: 
+with estimated cluster number k by SCALE if k is unknown: 
 
     SCALE.py -d [input]
 
-#### Data availability  
-Download all the **provided datasets** [[Download]](https://cloud.tsinghua.edu.cn/d/eb4371c556bc46ef8516/)  
+#### Output
+Output will be saved in the output folder including:
+* **model.pt**:  saved model to reproduce results cooperated with option --pretrain
+* **feature.txt**:  latent feature representations of each cell used for clustering or visualization
+* **cluster_assignments.txt**:  clustering assignments of each cell
+* **tsne.txt**:  2d t-SNE embeddings of each cell
+* **tsne.pdf**:  visualization of 2d t-SNE embeddings of each cell
 
+#### Imputation  
+Get binary imputed data in folder **binary_imputed** with option **--binary** (recommended for saving storage)
+
+    SCALE.py -d [input] --binary  
+    
+or get numerical imputed data in file **imputed_data.txt** with option **--impute**
+
+    SCALE.py -d [input] --impute
+     
 #### Useful options  
 * save results in a specific folder: [-o] or [--outdir] 
-* filter rare peaks if the peaks quality if not good or too many: [-x]
+* filter rare peaks if the peaks quality if not good or too many, default is 0.01: [-x]
+* filter low quality cells by valid peaks number, default 100: [--min_peaks]  
 * modify the initial learning rate, default is 0.002: [--lr]  
 * change the batch size, default is 32: [--batch_size]
 * change iterations by watching the convergence of loss, default is 30000: [-i] or [--max_iter]  
@@ -52,17 +63,9 @@ Download all the **provided datasets** [[Download]](https://cloud.tsinghua.edu.c
 #### Note    
 If come across the nan loss, 
 * try another random seed
-* filter peaks with harsher threshold like -x 4 or -x 6
+* filter peaks with harsher threshold like -x 0.04 or -x 0.06
 * change the initial learning rate to 0.0002 
 	
-#### Results
-Results will be saved in the output folder including:
-* model.pt
-* feature.txt
-* cluster_assignments.txt
-* imputed_data.txt
-* tsne.txt
-* tsne.pdf
 
 #### Help
 Look for more usage of SCALE
@@ -82,9 +85,16 @@ Use functions in SCALE packages.
   <img src="https://github.com/jsxlei/SCALE/wiki/png/memory.png" width="350" /> 
 </p>
 
+#### Data availability  
+Download all the **provided datasets** [[Download]](https://cloud.tsinghua.edu.cn/d/eb4371c556bc46ef8516/) 
+
 ## Tutorial
 
 
 **[Tutorial Forebrain](https://github.com/jsxlei/SCALE/wiki/Forebrain)**   Run SCALE on dense matrix **Forebrain** dataset (k=8, 2088 cells)
 	
 **[Tutorial Mouse Atlas](https://github.com/jsxlei/SCALE/wiki/Mouse-Atlas)**   Run SCALE on sparse matrix **Mouse Atlas** dataset (k=30, ~80,000 cells)
+
+
+## Reference
+Lei Xiong, Kui Xu, Kang Tian, Yanqiu Shao, Lei Tang, Ge Gao, Michael Zhang, Tao Jiang & Qiangfeng Cliff Zhang. SCALE method for single-cell ATAC-seq analysis via latent feature extraction. Nature Communications, (2019). https://www.nature.com/articles/s41467-019-12630-7
