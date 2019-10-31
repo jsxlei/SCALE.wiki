@@ -65,7 +65,9 @@ imputed = pd.read_csv('output/imputed_data.txt', sep='\t', index_col=0)
 ```
 or **binary_imputed** folder  
 ```
-imputed = pd.DataFrame(read_mtx('output/binary_imputed').toarray().T)
+from scale.dataset import *
+count, peak, barcode = read_mtx('output/binary_imputed')
+imputed = pd.DataFrame(count.toarray().T, index=peak, columns=barcode)
 ```
 
 imputed results improved identification of motifs by **[chromVAR](https://github.com/GreenleafLab/chromVAR)**.  
