@@ -8,7 +8,7 @@
 	cd SCALE
 	python setup.py install
 
-Get started with downloaded scATAC-seq data **Forebrain** [[Download]](https://cloud.tsinghua.edu.cn/d/bda0332212154163a647/)
+Get started with downloaded scATAC-seq data **Forebrain** [[Download]](http://zhanglab.net/SCALE_SOURCE_DATA/Forebrain.tar)
 ## Run SCALE (command line)  
 ```
 SCALE.py -d Forebrain/data.txt -k 8 --impute
