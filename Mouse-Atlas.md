@@ -10,7 +10,7 @@ There should be three files store together in one folder:
 We define a class [SingleCellDataset](https://github.com/jsxlei/SCALE/blob/master/scale/dataset.py) to load scATAC-seq data.
 
 ### Get started
-Download the **mouse atlas** dataset [[Download]](https://cloud.tsinghua.edu.cn/d/cb184fb60c574cffa93e/)
+Download the **mouse atlas** dataset [[Download]](http://zhanglab.net/SCALE_SOURCE_DATA/mouse_atlas.tar)
 
 ### Run SCALE (command line)
 ```
